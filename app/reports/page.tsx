@@ -1,1 +1,14 @@
-import { Files } from "lucide-react";import { AppShell } from "@/components/truthlens/app-shell";import { ComingSoon } from "@/components/truthlens/coming-soon";export default function Page(){return <AppShell title="Reports" description="Browse and organize saved verification reports."><ComingSoon icon={Files} title="Report history is coming" description="Saved reports, search, filters, and exports will arrive when persistent storage is connected in Phase 2."/></AppShell>}
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { AppShell } from "@/components/truthlens/app-shell";
+import { ReportHistory } from "@/components/truthlens/report-history";
+
+export default function Page() {
+  return <AppShell
+    title="Reports"
+    description="Reopen your saved verification analyses."
+    action={<Link href="/analyze" className="button button-primary h-10 px-4">Analyze a response <ArrowRight className="size-4"/></Link>}
+  >
+    <ReportHistory/>
+  </AppShell>;
+}
