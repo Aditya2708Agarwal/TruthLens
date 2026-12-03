@@ -1,0 +1,410 @@
+
+====================================================================================================
+FILE: 1-Outer Cover Page-CSE.docx SECTIONS: 1 PARAS: 20 TABLES: 0
+SECTION 0 size 8.268055555555556 11.693055555555556 margins 1.0 1.0 1.0 1.0
+P: [TITLE]
+P: A Project Report
+P: Submitted in partial fulfilment of the requirement for the degree of
+P: BACHELOR OF TECHNOLOGY
+P: in
+P: Computer Science
+P: Submitted by:
+P: Student 1 (Roll number)
+P: Student2 (Roll number)
+P: Student 3 (Roll number)
+P: Under the Supervision of:
+P: Dr./Mr./Ms. Supervisor Name
+P: Designation
+P: CSE Department
+P: Department of Computer Science and Engineering
+P: ABES Engineering College
+P: 19th Km Stone, NH-09, Ghaziabad (U.P)
+P: November, 2026
+
+====================================================================================================
+FILE: 2-General Guidelines.docx SECTIONS: 1 PARAS: 37 TABLES: 0
+SECTION 0 size 8.5 11.0 margins 1.0 1.0 1.0 1.0
+P: GENERAL GUIDELINES
+P: The main heading should be in Times New Roman (Font Size 14), Bold
+P: The subheadings should be in Times New Roman (Font Size 12), Bold
+P: The entire text should be in Times New Roman (Font Size 12)
+P: Numbering of Figures and Tables
+P: All figures and tables must be numbered sequentially within each chapter.
+P: Figures:
+P: Format of the Figure Caption:
+P: Figure <Chapter Number>.<Figure Number>: Caption (Times New Roman, Font Size-10), center aligned
+P: The caption of a figure should appear below the figure.
+P: Every figure must be referred to in the text before it appears.
+P: If a figure is taken from another paper, website, or book, citation must be given.
+P: Tables:
+P: Format of the Table Caption:
+P: Table <Chapter Number>.<Table Number>: Caption (Times New Roman, Font Size-10), center Aligned
+P: The caption of a table should appear above the table
+P: Tables should also be mentioned in the text before they appear.
+P: Example
+P: If the figure appears in Chapter 3:
+P: Figure 3.1: System Architecture
+P: Figure 3.2: Proposed Methodology
+P: The overall workflow of the proposed system is illustrated in Figure 3.1.
+P: When referring to multiple figures: The preprocessing and classification stages are illustrated in Figures 3.2 and 3.3.
+P: If a figure has parts (a), (b), (c): The input image and segmented output are shown in Figure 4.5(a) and Figure 4.5(b) respectively.
+P: Figure 2.3: Transformer Architecture [12], where [12] is the reference in the bibliography.
+P: Similarly for tables:
+P: Table 2.1: Dataset Description
+P: Table 4.3: Experimental Results
+P: The distribution of the dataset used in this study is presented in Table 3.1.
+P: Guidelines for Citing References Inside the Text (IEEE Format)
+P: In IEEE style, references are cited using numbers inside square brackets. For example [1], [2], [3]
+P: In IEEE style, the citation number is placed before the period.
+P: If a reference is cited again later in the document, use the same number again.
+P: If multiple papers support the same statement, cite them together.
+P: Example
+P: Machine learning techniques are widely used in medical diagnosis [1].
+P: Several studies have applied deep learning for disease detection [4], [5], [6].
+
+====================================================================================================
+FILE: 3-CSE_Initial Pages.docx SECTIONS: 3 PARAS: 212 TABLES: 3
+SECTION 0 size 8.268055555555556 11.693055555555556 margins 1.3784722222222223 0.7875 1.3784722222222223 0.7875
+SECTION 1 size 8.268055555555556 11.693055555555556 margins 1.3784722222222223 0.7875 1.3784722222222223 0.7875
+SECTION 2 size 8.268055555555556 11.693055555555556 margins 1.3784722222222223 0.7875 1.3784722222222223 0.7875
+P: DECLARATION
+P: We hereby declare that this submission is our own work that, to the best of our knowledge and belief, it contains no material previously published or written by another person nor material which to a substantial extent has been accepted for the award of any other degree or diploma of the university or other institute of higher learning, except where due acknowledgment has been made in the text.
+P: Signature:
+P: Name:
+P: Roll number:
+P: Date:
+P: Signature:
+P: Name:
+P: Roll number:
+P: Date:
+P: Signature:
+P: Name:
+P: Roll number:
+P: Date:
+P: Signature:
+P: Name:
+P: Date:
+P: CERTIFICATE
+P: This is to certify that project report entitled “Title of the project” which is submitted by [student1, student2, student3] in partial fulfilment of the requirement for the award of degree B. Tech. in Department of Computer Science and Engineering of Dr. A.P.J. Abdul Kalam, Technical University, is a record of the candidates’ own work carried out by them under my supervision. The matter embodied in this thesis is original and has not been submitted for the award of any other degree.
+P: Date:						(Supervisor Signature)
+P: Name
+P: Designation
+P: Department of Computer Science and Engineering
+P: ABES Engineering College, Ghaziabad.
+P: ACKNOWLEDGEMENT
+P: It gives us a great sense of pleasure to present the report of the B. Tech. Project undertaken during B. Tech Final Year. We owe special debt of gratitude to Guide Designation & Name Department of Computer Science and Engineering, ABES Engineering College, Ghaziabad for his constant support and guidance throughout the course of our work. His/Her sincerity, thoroughness and perseverance have been a constant source of inspiration for us. It is only his cognizant efforts that our endeavours have seen light of the day.
+P: We also take the opportunity to acknowledge the contribution of Professor (Dr.) Pankaj Kumar Sharma, Head of Department of Computer Science and Engineering, ABES Engineering College, Ghaziabad for his full support and assistance during the development of the project.
+P: We also do not like to miss the opportunity to acknowledge the contribution of all faculty members of the department for their kind assistance and cooperation during the development of our project. Last but not the least, we acknowledge our friends for their contribution in the completion of the project.
+P: Signature:
+P: Name:
+P: Roll No.
+P: Date:
+P: Signature:
+P: Name:                                                   Roll No.
+P: Date:
+P: Signature:
+P: Name:
+P: Roll No.
+P: Date:
+P: Signature:
+P: Name:
+P: Roll No.
+P: Date:
+P: ABSTRACT
+P: The project resembles a device which can control various electrical devices simultaneously using a remote. The switching operation of the devices can be preset using remote according to the date time and year. This can also perform the operation repeatedly up to 100 years. The whole operation can be protected by a password which can be changed according to the privacy.  This project    based on the Atmel AT89C52 and Dallas real-time clock (RTC) chip DS12887 to control and remotely program the switching operation of the electrically operated devices. The devices can be switched on/off at precise times repeatedly every day, every month. The microcontroller can be programmed for device control using a normal Philips TV remote control. Through this circuitry we can control the operation of devices by distant places. To build this system, sensing technology, long distance communication system, microcontroller has been used. This Project increases the operational security of devices in an organization.
+P: Keywords: CNN, Machine Learning (at least 5-6 keywords)
+P: APPENDIX
+P: LIST OF SYMBOLS
+P: [x]	Integervalue ofx.
+P: ≠	NotEqual
+P: 	Belongsto
+P: €	Euro-A Currency
+P: _	Opticaldistance
+P: _o	Opticalthicknessoropticalhalfthickness
+P: LIST OF ABBREVIATIONS
+P: AAM	ActiveAppearanceModel
+P: ICA	IndependentComponentAnalysis
+P: ISC	IncrementSignCorrelation
+P: PCA	PrincipalComponentAnalysis
+P: ROC	ReceiverOperatingCharacteristics
+TABLE 0
+ | TABLE OF CONTENT | TABLE OF CONTENT | 
+ | Title                                                                                               Page No. | Title                                                                                               Page No. | Title                                                                                               Page No.
+ | Declaration | ii | ii
+ | Certificate | iii | iii
+ | Acknowledgement | iv | iv
+ | Abstract | v | v
+ | List of Table | vi | vi
+ | List of Figure | vii | vii
+ | List of Symbol | viii | viii
+ | List of Abbreviation  | ix | ix
+CHAPTER 1 INTRODUCTION | CHAPTER 1 INTRODUCTION | 1 - 50 | 1 - 50
+ |  / 1.1.1 / 1.1.2 | 1 / 2 / 3 | 1 / 2 / 3
+ | 1.2 | 4 | 4
+ | 1.3 | 5 | 5
+ | 1.4 | 6 | 6
+ | 1.5 |  | 
+ |  |  | 
+CHAPTER 2 LITERATURE REVIEW | CHAPTER 2 LITERATURE REVIEW | 51-60 | 51-60
+ | 2.1 / 2.1.1 / 2.1.2 | 51 / 52 / 54 | 51 / 52 / 54
+ | 2.2 | 55 | 55
+ | 2.3 | 56 | 56
+ | 2.4 |  | 
+ | 2.5 |  | 
+ | 2.6 |  | 
+ | 2.7 |  | 
+ |  |  | 
+CHAPTER 3 SYSTEM ANALYSIS AND DESIGN | CHAPTER 3 SYSTEM ANALYSIS AND DESIGN | 60-80 | 60-80
+ | 3.1 / 3.1.1 / 3.1.2 | 61 / 62 / 63 | 61 / 62 / 63
+ | 3.2 | 64 | 64
+ | 3.3 | 65 | 65
+ | 3.4 |  | 
+ | 3.5 |  | 
+ |  |  | 
+ |  |  | 
+Chapter 4 ImpleMENTATION AND RESULT DISCUSSION | Chapter 4 ImpleMENTATION AND RESULT DISCUSSION | 81-90 | 81-90
+ | 4.1 / 4.1.1 / 4.1.2 | 81 / 82 / 83 | 81 / 82 / 83
+ | 4.2 | 84 | 84
+ | 4.3 | 85 | 85
+ | 4.4 | 86 | 86
+ |  |  | 
+CHAPTER 5 CONCLUSION AND FUTURE SCOPE | CHAPTER 5 CONCLUSION AND FUTURE SCOPE | 90-95 | 90-95
+ | 5.1 / 5.1.1 / 5.1.2 | 91 / 92 / 93 | 91 / 92 / 93
+ | 5.2 | 94 | 94
+ | 5.3 |  | 
+ |  |  | 
+ |  |  | 
+ |  |  | 
+ |  |  | 
+REFERENCES | REFERENCES | 102-103 | 102-103
+PUBLICATION DETAILS /            A. Review Research Paper-1, its Plagiarism Report and  /                 communication mail for submission/acceptance or paper  /                  Presentation certificate                                                    /             /  | PUBLICATION DETAILS /            A. Review Research Paper-1, its Plagiarism Report and  /                 communication mail for submission/acceptance or paper  /                  Presentation certificate                                                    /             /  | 104-109 /  | 104-109 / 
+TABLE 1
+ /  / No. | LIST OF TABLES /  / Title |  /  / Page No.
+1 |  | 8
+2 |  | 9
+3 |  | 12
+ |  | 
+TABLE 2
+ | LIST OF FIGURES /  | 
+No. | Title | Page No.
+1 |  | 5
+2 |  | 7
+3 |  | 8
+4 |  | 11
+5 |  | 13
+6 |  | 14
+7 |  | 17
+8 |  | 18
+9 |  | 19
+10 |  | 20
+11 |  | 20
+12 |  | 21
+
+====================================================================================================
+FILE: 4-Chapertization.docx SECTIONS: 1 PARAS: 218 TABLES: 0
+SECTION 0 size 8.268055555555556 11.693055555555556 margins 0.9375 0.7798611111111111 1.3701388888888888 0.7798611111111111
+P: CHAPTER 1
+P: INTRODUCTION
+P: (Main-Heading: Font Size 14)-
+P: Text of paragraph: font size 12
+P: (Sub-Heading: Font Size 12)
+P: Text of paragraph: font size 12
+P: 1.1.2
+P: 1.1.3
+P: 1.1.4
+P: 1.2
+P: 1.2.1
+P: 1.2.2
+P: 1.2.3
+P: 1.2.4
+P: 1.3
+P: 1.3.1
+P: 1.3.2
+P: 1.3.3
+P: 1.3.4
+P: CHAPTER 2
+P: LITERATURE REVIEW
+P: 2.1
+P: 2.1.1
+P: 2.1.2
+P: 2.2
+P: 2.2.1
+P: 2.2.2
+P: Table 2.1 Summary of Research Papers
+P: CHAPTER 3
+P: METHODOLOGY
+P: 3.1
+P: 3.1.1
+P: 3.1.2
+P: 3.2
+P: 3.2.1
+P: Figure 3.1: Structure of SSD
+P: CHAPTER 4
+P: Result and discussion
+P: 4.1
+P: 4.1.1
+P: 4.1.2
+P: 4.2
+P: 4.2.1
+P: 4.2.2
+P: CHAPTER 5
+P: Conclusion and future scope
+P: 5.1
+P: 5.2
+P: REFERENCES
+P: [1] T. Chen and C. Guestrin, “XGBoost: A scalable tree boosting system,” in Proc. 22nd ACM SIGKDD Int. Conf. Knowledge Discovery and Data Mining, San Francisco, CA, USA, 2016, pp. 785–794.
+P: [2] A. Vaswani et al., “Attention is all you need,” in Advances in Neural Information Processing Systems (NeurIPS), vol. 30, 2017, pp. 5998–6008.
+P: [3] D. P. Kingma and J. Ba, “Adam: A method for stochastic optimization,” in Proc. Int. Conf. Learning Representations (ICLR), San Diego, CA, USA, 2015.
+P: [4] J. Schmidhuber, “Deep learning in neural networks: An overview,” Neural Networks, vol. 61, pp. 85–117, Jan. 2015.
+P: [5] I. Goodfellow, Y. Bengio, and A. Courville, Deep Learning. Cambridge, MA, USA: MIT Press, 2016.
+P: [6] A. Krizhevsky, I. Sutskever, and G. E. Hinton, “ImageNet classification with deep convolutional neural networks,” in Proc. Advances in Neural Information Processing Systems (NeurIPS), 2012, pp. 1097–1105.
+P: PUBLICATION DETAILS
+P: Title: “……………………”
+P: Authors:
+P: Status:
+P: Submitted To:
+P: Submission Date:
+
+====================================================================================================
+FILE: TruthLens_Paper1_IEEE.docx SECTIONS: 6 PARAS: 109 TABLES: 4
+SECTION 0 size 8.5 11.0 margins 0.75 1.0 0.625 0.625
+SECTION 1 size 8.5 11.0 margins 0.75 1.0 0.625 0.625
+SECTION 2 size 8.5 11.0 margins 0.75 1.0 0.625 0.625
+SECTION 3 size 8.5 11.0 margins 0.75 1.0 0.625 0.625
+SECTION 4 size 8.5 11.0 margins 0.75 1.0 0.625 0.625
+SECTION 5 size 8.5 11.0 margins 0.75 1.0 0.625 0.625
+P: TruthLens: Fusing Evidence Grounded Verification and Sampling Consistency for Sentence Level Hallucination Detection in Large Language Models
+P: Abstract: Large language models often state false facts as fluently as true ones, and readers have no simple way to tell which sentences deserve trust. Detectors for this problem have followed two separate routes. Sampling methods such as SelfCheckGPT judge a sentence by whether the model repeats it across stochastic answers, while verification methods check the sentence against retrieved documents. Each route has a known blind spot: a model can repeat the same error with confidence, and retrieval can miss the right document. This study presents TruthLens, a sentence level detector that combines both signals. For every sentence it retrieves Wikipedia passages with a dense encoder, scores them with a DeBERTaV3 natural language inference model, measures agreement with 20 sampled answers, and feeds the five resulting features to a calibrated logistic regression. On the WikiBio GPT-3 hallucination benchmark (238 passages, 1,908 sentences), with retrieval over the full pool of 2,576 evidence chunks, the fusion reached an AUPRC of 93.07 for nonfactual sentences, 48.86 for major inaccuracies and 74.45 for factual sentences, against 90.65, 34.97 and 62.10 for the sampling baseline. Every gain was significant under a paired passage bootstrap (). With only five sampled answers, the fusion still outperformed the sampling branch that used twenty. Evidence and self consistency fail in different places, so their combination improves detection; future work will test the detector on atomic claims and open web evidence.
+P: Index Terms: large language models, hallucination detection, natural language inference, uncertainty estimation, fact verification, dense retrieval
+P: I. Introduction
+P: Large language models (LLMs) now answer questions, summarize documents and draft reports for a very wide audience. They also produce statements that are false yet fluent, a behavior usually called hallucination. The difficulty is not that whole answers are wrong. In a typical GPT-3 biography, accurate and inaccurate sentences sit side by side in the same paragraph [1], so a reader who cannot check each sentence must either trust the entire answer or throw it away. Both choices are costly, and the second wastes the parts that were right.
+P: Two families of detectors work at the sentence level. The first needs no outside data. SelfCheckGPT samples several answers to the same prompt and flags sentences that the model fails to repeat [1], and semantic entropy measures how much sampled answers disagree in meaning [2][3]. These methods suit black box models, but agreement does not imply truth. When a model has absorbed a wrong fact firmly, it repeats that fact across samples, and a consistency score rates it as safe. The second family checks claims against trusted text. FActScore splits a generation into atomic facts and looks each one up in Wikipedia [5], and later systems search the web for evidence [7][8][9]. These checks catch confident errors, but they stumble when retrieval returns the wrong passage or when the knowledge source says nothing about the claim.
+P: Because the two failure modes look so different, a natural question is whether one signal can cover the gaps of the other. Prior studies mostly report each family in isolation, and systems that do mix evidence with model judgment tend to hand the final decision to a large LLM, which adds cost and makes the decision hard to inspect. This study takes a lighter route. From each family it computes a small set of interpretable scores, and a calibrated linear model learns how much weight each score deserves.
+P: This paper describes the detection module of TruthLens. The contributions of this study are as follows:
+P: • This study proposes a sentence level detector that fuses three evidence features, namely retrieval gap, best entailment and strongest contradiction from an NLI model, with two sampling consistency features in a standardized logistic regression.
+P: • The detector is evaluated on the WikiBio GPT-3 benchmark [1][17] in two retrieval settings, one that supplies the correct Wikipedia article and one that searches all 238 articles, and the results are reported with passage level bootstrap intervals and paired significance tests.
+P: • Ablations over the number of sampled answers, the number of retrieved chunks and each individual feature show that evidence allows the detector reach the same accuracy with far fewer samples.
+P: Section II reviews related work, and Section III describes the method and evaluation protocol. Section IV reports and discusses the results, and Section V concludes the paper.
+P: II. Related Work
+P: A. Uncertainty and Self Consistency
+P: Manakul et al. [1] generated biographies with GPT-3, labeled all 1,908 sentences by hand and compared several ways of scoring a sentence against stochastic samples: BERTScore, question answering, n gram overlap, NLI and direct prompting of an LLM. Without any retrieval, the NLI variant reached an AUPRC of 92.50 for nonfactual sentences and the prompting variant 93.42. The approach treated agreement as evidence, however, which left it exposed to errors that the model repeated.
+P: Kuhn et al. [3] pointed out that token level entropy misleads when one meaning can be phrased in many ways. They grouped samples by mutual entailment and computed entropy over meanings instead of strings. Farquhar et al. [2] carried this semantic entropy over to confabulation detection in free form answers and longer biographies. Both methods assumed that a hallucination showed up as disagreement between samples. Kadavath et al. [4] took a different angle and asked models to judge the probability that their own answer was true. They found good calibration in several formats, although it degraded on unfamiliar tasks. UQLM [16] packaged many black box and white box uncertainty scorers in one Python library. None of these methods consulted an outside source.
+P: B. Evidence Based Verification
+P: FEVER [6] framed fact checking as retrieval followed by a three-way decision between Supported, Refuted and NotEnoughInfo over Wikipedia, with claims written by annotators rather than generated by a model. FActScore [5] broke long generations into atomic facts and measured what share of them Wikipedia supported; it scored a whole output rather than ranking individual sentences. VeriScore [7] observed that many generated sentences were not verifiable at all, so it extracted only verifiable claims and checked them against web search results. SAFE [8] let an LLM agent issue search queries for each fact in a long answer, and FacTool [9] extended tool based checking to code, math and scientific review. All four relied on a strong LLM for decomposition, judgment or both, so each check cost several model calls.
+P: C. Lightweight Checkers and Correction
+P: AlignScore [11] trained one alignment model on data from many tasks to decide whether a text agrees with a given context. MiniCheck [10] trained small checkers on synthetic examples and approached GPT-4 accuracy on grounded fact checking at far lower cost. Both assumed that the grounding document was already known. RARR [12] retrieved evidence and then revised the generated text so that unsupported content was fixed while the rest survived, and Chain of Verification [13] had the model draft check questions, answer them independently and rewrite its answer. These two targeted correction rather than detection. Benchmarks such as HaluEval [14] and TruthfulQA [15] measured hallucination at the response level, but only the WikiBio GPT-3 set [1] supplied sentence labels, stochastic samples and a reference article together.
+P: Table I summarizes these studies and shows a consistent pattern. Sampling methods had no access to evidence, and evidence methods either assumed that the right document was given or paid for an LLM judge. No study in the table combined retrieved evidence and sampling consistency inside one inexpensive, calibrated model and tested the combination on the same sentences. This study addresses that gap.
+P: TABLE I
+P: Summary of Reviewed Studies
+P: III. Methodology
+P: A. Problem Setup
+P: An LLM answers a prompt with a passage  that is split into sentences . Each sentence carries a human label: accurate, minor inaccurate or major inaccurate. For the same prompt, the dataset also provides  stochastic answers . The detector must output a score  in  that is high when  is hallucinated. Fig. 1 shows how TruthLens computes this score from two independent branches that meet in a single fusion model.
+P: Fig. 1. TruthLens detection pipeline. The evidence branch (orange) retrieves Wikipedia chunks and scores them with NLI; the uncertainty branch (blue) scores the sentence against sampled answers with the same NLI model. Five features from the two branches enter a calibrated logistic regression (green).
+P: B. Evidence Branch
+P: The evidence corpus comes from the Wikipedia biographies of all 238 subjects in the benchmark [17]. Each article was split into sentences, and a window of two consecutive sentences was slid over them with a stride of one, which produced 2,576 chunks. Sentences and chunks were embedded with the MiniLM sentence encoder from the Sentence Transformers library [18], normalized to unit length and compared by cosine similarity. Two retrieval settings were used. In the oracle setting a sentence is matched only against chunks of its own subject's article, which gives an upper bound. In the pooled setting it is matched against all 2,576 chunks, so the retriever must also find the right person. The main experiments use the top  chunks, a value fixed before any experiment was run.
+P: Each retrieved chunk  and the sentence  form a premise and hypothesis pair for a DeBERTaV3 large NLI model [19] released by Laurer et al. [20], which was fine tuned on MNLI, FEVER, ANLI, LingNLI and WANLI. The model returns probabilities ,  and ; the label order was read from the model configuration rather than assumed. The three evidence features are defined in (1), (2) and (3):
+P: (1)
+P: (2)
+P: (3)
+P: Here  is the sentence encoder. A high  means no chunk supports the sentence, a high  means some chunk contradicts it, and a high  means nothing in the corpus even resembles it.
+P: C. Uncertainty Branch
+P: The same NLI model compares the sentence with each full sampled answer, now used as the premise. Following the NLI formulation of SelfCheckGPT [1], contradiction is normalized against entailment and averaged over samples, as given in (4), and the mean lack of entailment is added as a second feature in (5):
+P: (4)
+P: (5)
+P: Both scores rise when the model's own resamples fail to back up the sentence. Used alone, the score in (4) is the SelfCheckGPT NLI baseline.
+P: D. Fusion Model
+P: The five scores form a vector that is standardized to zero mean and unit variance on the training data, which gives . A logistic regression maps this vector to a probability of hallucination, as expressed in (6), and its weights are fitted by minimizing the regularized loss in (7):
+P: (6)
+P: (7)
+P: This study used  and the  penalty in (7). A linear model suits the setting: there are only five features and about 1,500 training sentences per fold, the weights can be read directly, and the output is already a probability, which the user interface of TruthLens needs. Every feature is oriented so that larger values mean greater risk, so a positive weight means the feature helps as intended.
+P: E. Evaluation Protocol
+P: Five fold cross validation grouped by passage (stratified, seed 42) was used, so no passage contributed sentences to both training and test folds, and every sentence received an out of fold probability. The baselines ran through exactly the same folds with their own feature subsets, which keeps the comparison fair. Three tasks defined in [1] are reported. NonFact treats minor and major inaccuracies as positive. NonFact* treats only major inaccuracies as positive and drops the 32 passages that are hallucinated end to end, leaving 1,632 sentences. Factual treats accurate sentences as positive. The main metric is the area under the precision recall curve (AUPRC), computed as average precision in (8):
+P: (8)
+P: where  and  are precision and recall at the th threshold. The evaluation also reports AUROC, the F1 score and balanced accuracy at the threshold that maximized F1 on each training fold, and the expected calibration error [21] over ten equal width bins , as defined in (9):
+P: (9)
+P: To estimate uncertainty, 1,000 bootstrap resamples of whole passages were drawn, every metric was recomputed on each resample, and the 2.5th and 97.5th percentiles were taken as interval bounds. Differences between methods were tested on the same resamples with a paired two sided test; with 1,000 resamples the smallest  value this test can resolve is 0.002.
+P: F. Implementation
+P: The pipeline is written in Python with PyTorch 2.11, Transformers 5.16.1, Sentence Transformers 5.7.0 and scikit-learn 1.6.1. It was run on one NVIDIA Tesla T4 GPU in Google Colab, using half precision inference and a batch size of 32. A full run, covering 38,160 sample pairs, both retrieval settings with up to ten chunks each, all ablations and the bootstrap, took 1,175.5 s. NLI outputs are cached, so the ablations reuse them without further GPU work. The Hugging Face identifiers are sentence-transformers/all-MiniLM-L6-v2 and MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli.
+P: IV. Results and Discussion
+P: A. Dataset
+P: This study used the WikiBio GPT-3 hallucination dataset released with SelfCheckGPT [1], available at https://huggingface.co/datasets/potsawee/wiki_bio_gpt3_hallucination. Its prompts ask GPT-3 to write a Wikipedia style passage about a person drawn from the WikiBio corpus [17], and it provides the real Wikipedia text for each person. The set holds 238 passages and 1,908 annotated sentences: 516 accurate (27.0%), 631 minor inaccurate (33.1%) and 761 major inaccurate (39.9%). Each passage comes with 20 stochastic answers to the same prompt. The class balance matches the random baselines reported in [1] exactly (72.96, 29.72 and 27.04 AUPRC for the three tasks), which confirms that the data loading and task definitions in this study agree with the original study.
+P: B. Main Results
+P: Table II lists AUPRC for all three tasks and AUROC for NonFact. The fusion model was best on every task in both settings. In the realistic pooled setting it reached 93.07 on NonFact against 90.65 for the SelfCheck NLI baseline, a gain of 2.44 points (95% CI 1.07 to 3.85, ). The margins grew sharply on the harder tasks: 13.82 points on NonFact* (48.86 against 34.97, CI 10.89 to 16.67) and 12.30 points on Factual (74.45 against 62.10, CI 9.05 to 15.99). The fused AUPRC interval for NonFact was 91.3 to 94.6. Against the two feature uncertainty branch the NonFact gain shrank to 1.42 points (CI 0.15 to 2.66, ), the smallest margin observed in this study, but it remained significant.
+P: TABLE II
+P: Detection Results (AUPRC ×100 per Task, AUROC ×100 for NonFact)
+P: Uncertainty rows need no retrieval and are identical in both settings. The last row is quoted from [1], which used a different NLI checkpoint.
+P: The evidence branch alone behaved differently. Its single feature in (1) reached only 79.51 on NonFact, far below sampling, yet on NonFact* it beat sampling, 39.53 against 34.97. The feature means explain this. The sampling score in (4) averaged 0.464 for accurate sentences but 0.757 and 0.754 for minor and major errors, so it separates right from wrong but hardly distinguishes a small slip from a fabrication. The retrieval gap in (3) behaved in the opposite way: 0.356 for accurate sentences, 0.386 for minor errors and 0.523 for major ones, because an invented fact often has no close passage anywhere in the article. Each branch therefore sees something the other misses, which is exactly the condition under which fusion helps.
+P: Moving from the oracle to the pooled setting cost the fusion only 1.12 points on NonFact (94.19 to 93.07), while the evidence branch alone dropped 6.36 points (90.39 to 84.03). Pooled retrieval found a chunk from the correct article in first place for 60.27% of sentences, rising to 74.06% within the top five and 79.30% within the top ten. When retrieval fails, the uncertainty features carry the decision, and Table III shows the model shifting weight toward them in the pooled setting.
+P: At the threshold chosen on training folds, the pooled fusion achieved an F1 score of 0.894 and a balanced accuracy of 0.754 on NonFact, compared with 0.873 and 0.678 for SelfCheck NLI. Calibration was good for both, with ECE values of 0.023 and 0.022, so the fused probability can be shown to users without further adjustment.
+P: The last row of Table II gives the published SelfCheckGPT NLI result [1]. When the score in (4) was applied directly, without any learning, it yielded 91.05, 34.46 and 63.17 on the three tasks, somewhat below the published 92.50, 45.17 and 66.08. The largest gap is on NonFact*, and the likely reason is that the NLI checkpoint used in this study differs from the one used in [1]. Cross study comparisons should therefore be read with care. Even so, the pooled fusion exceeded the published NLI numbers on all three tasks. The published prompting variant, which calls an LLM for every sentence and every sample, scored 93.42, 53.19 and 67.09 [1]. The fusion model outperformed it on Factual in both settings and on NonFact in the oracle setting, but not on NonFact*, and it needs no LLM calls at detection time.
+P: Fig. 2 plots the precision recall curves for NonFact and NonFact* in the pooled setting. On NonFact* the SelfCheck curve stays close to the random line of 0.297 at every recall level, while the fusion keeps precision above 0.5 until recall passes roughly 0.35. The sentences the fusion ranks as most suspicious are therefore mostly real fabrications, which is what a reader scanning a flagged answer needs.
+P: Fig. 2. Precision recall curves in the pooled retrieval setting for (a) NonFact and (b) NonFact*. Dotted gray lines mark the random baseline.
+P: C. Ablation Studies
+P: Fig. 3(a) varies the number of sampled answers . The uncertainty branch climbed from 82.71 with one sample to 91.66 with twenty, so it depends heavily on sampling. The pooled fusion reached 92.02 with just five samples, already above the uncertainty branch at twenty, and the oracle fusion scored 92.22 with a single sample. Since each sample is a full LLM generation, evidence reduces the sampling cost of detection roughly fourfold at equal accuracy.
+P: Fig. 3(b) varies the number of retrieved chunks . The pooled evidence branch lost accuracy as  grew, from 86.00 at  to 83.66 at , because extra chunks often come from other people's articles and add spurious entailment or contradiction. The fusion hardly moved (93.50 to 93.00 in the pooled setting). A value of  would have scored slightly higher than the preset , but the preset value is reported to avoid tuning on the test data.
+P: Fig. 3. NonFact AUPRC as (a) the number of sampled answers  and (b) the number of retrieved chunks  change.
+P: Table III gives the standardized weights of the fusion model and the AUPRC after removing each feature in turn. All weights were positive, so every score pushed in the intended direction. In the oracle setting the weights were fairly even and removing the retrieval gap hurt most (94.19 to 92.93). In the pooled setting the model leaned on the sampling score (weight 0.823), and removing it cost 3.06 points. The contradiction feature in (2) earned the smallest pooled weight, 0.211, and dropping it left AUPRC unchanged (93.10 against 93.07), which suggests contradictions from wrongly retrieved chunks carry little reliable signal.
+P: TABLE III
+P: Fusion Weights and Feature Removal (NonFact AUPRC ×100)
+P: D. Limitations
+P: These results come from one benchmark: 238 biographies generated by a single model and checked against Wikipedia. The unit of analysis is a sentence, not an atomic claim, and even the pooled setting searches a closed corpus of 238 articles rather than the open web. The fusion is supervised, and although the grouped folds keep test passages unseen, this study has not yet shown that its weights transfer to other domains or generators. The full TruthLens system will also include the UQLM package [16], which was not used in this study.
+P: V. Conclusion
+P: This study tested whether evidence and self consistency, two signals that fail in different places, work better together than apart. On the WikiBio GPT-3 benchmark, the combination clearly outperformed either signal alone. A logistic regression over five interpretable features raised AUPRC in the pooled retrieval setting from 90.65 to 93.07 for nonfactual sentences, from 34.97 to 48.86 for major inaccuracies and from 62.10 to 74.45 for factual sentences, and each gain held under a paired passage bootstrap. The two branches proved complementary in a measurable way: sampling separates correct from incorrect sentences, while the retrieval gap singles out outright fabrications. Evidence also made sampling cheaper, since five samples plus retrieval beat twenty samples alone. The whole pipeline ran in under 20 minutes on a single T4 GPU and needs no LLM calls at detection time beyond the sampled answers. Future work will replace sentences with atomic claims, test the fusion on other generators and domains with open web retrieval, and add the correction step of TruthLens, which rewrites flagged sentences from the retrieved evidence.
+P: References
+P: [1]	P. Manakul, A. Liusie, and M. Gales, "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models," in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), Singapore, 2023, pp. 9004 to 9017, doi: 10.18653/v1/2023.emnlp-main.557.
+P: [2]	S. Farquhar, J. Kossen, L. Kuhn, and Y. Gal, "Detecting hallucinations in large language models using semantic entropy," Nature, vol. 630, no. 8017, pp. 625 to 630, 2024, doi: 10.1038/s41586-024-07421-0.
+P: [3]	L. Kuhn, Y. Gal, and S. Farquhar, "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation," in Proc. Int. Conf. Learning Representations (ICLR), 2023.
+P: [4]	S. Kadavath et al., "Language Models (Mostly) Know What They Know," arXiv:2207.05221, 2022.
+P: [5]	S. Min et al., "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation," in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2023, pp. 12076 to 12100, doi: 10.18653/v1/2023.emnlp-main.741.
+P: [6]	J. Thorne, A. Vlachos, C. Christodoulopoulos, and A. Mittal, "FEVER: a Large-scale Dataset for Fact Extraction and VERification," in Proc. Conf. North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL HLT), vol. 1, 2018, pp. 809 to 819, doi: 10.18653/v1/N18-1074.
+P: [7]	Y. Song, Y. Kim, and M. Iyyer, "VeriScore: Evaluating the factuality of verifiable claims in long-form text generation," in Findings of the Association for Computational Linguistics: EMNLP 2024, 2024, pp. 9447 to 9474, doi: 10.18653/v1/2024.findings-emnlp.552.
+P: [8]	J. Wei et al., "Long-form factuality in large language models," in Advances in Neural Information Processing Systems 37 (NeurIPS), 2024, pp. 80756 to 80827, doi: 10.52202/079017-2567.
+P: [9]	I. Chern et al., "FacTool: Factuality Detection in Generative AI: A Tool Augmented Framework for Multi-Task and Multi-Domain Scenarios," arXiv:2307.13528, 2023.
+P: [10]	L. Tang, P. Laban, and G. Durrett, "MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents," in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2024, pp. 8818 to 8847, doi: 10.18653/v1/2024.emnlp-main.499.
+P: [11]	Y. Zha, Y. Yang, R. Li, and Z. Hu, "AlignScore: Evaluating Factual Consistency with A Unified Alignment Function," in Proc. 61st Annu. Meeting of the Association for Computational Linguistics (ACL), vol. 1, 2023, pp. 11328 to 11348, doi: 10.18653/v1/2023.acl-long.634.
+P: [12]	L. Gao et al., "RARR: Researching and Revising What Language Models Say, Using Language Models," in Proc. 61st Annu. Meeting of the Association for Computational Linguistics (ACL), vol. 1, 2023, pp. 16477 to 16508, doi: 10.18653/v1/2023.acl-long.910.
+P: [13]	S. Dhuliawala et al., "Chain-of-Verification Reduces Hallucination in Large Language Models," in Findings of the Association for Computational Linguistics: ACL 2024, 2024, pp. 3563 to 3578, doi: 10.18653/v1/2024.findings-acl.212.
+P: [14]	J. Li, X. Cheng, X. Zhao, J. Nie, and J. Wen, "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models," in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2023, pp. 6449 to 6464, doi: 10.18653/v1/2023.emnlp-main.397.
+P: [15]	S. Lin, J. Hilton, and O. Evans, "TruthfulQA: Measuring How Models Mimic Human Falsehoods," in Proc. 60th Annu. Meeting of the Association for Computational Linguistics (ACL), vol. 1, 2022, pp. 3214 to 3252, doi: 10.18653/v1/2022.acl-long.229.
+P: [16]	D. Bouchard, M. S. Chauhan, D. Skarbrevik, H. Ra, V. Bajaj, and Z. Ahmad, "UQLM: A Python Package for Uncertainty Quantification in Large Language Models," J. Mach. Learn. Res., vol. 27, no. 13, pp. 1 to 10, 2026.
+P: [17]	R. Lebret, D. Grangier, and M. Auli, "Neural Text Generation from Structured Data with Application to the Biography Domain," in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), 2016, pp. 1203 to 1213, doi: 10.18653/v1/D16-1128.
+P: [18]	N. Reimers and I. Gurevych, "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks," in Proc. Conf. Empirical Methods in Natural Language Processing and 9th Int. Joint Conf. Natural Language Processing (EMNLP IJCNLP), 2019, pp. 3982 to 3992, doi: 10.18653/v1/D19-1410.
+P: [19]	P. He, J. Gao, and W. Chen, "DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing," in Proc. Int. Conf. Learning Representations (ICLR), 2023.
+P: [20]	M. Laurer, W. van Atteveldt, A. Casas, and K. Welbers, "Less Annotating, More Classifying: Addressing the Data Scarcity Issue of Supervised Machine Learning with Deep Transfer Learning and BERT-NLI," Political Analysis, vol. 32, no. 1, pp. 84 to 100, 2024, doi: 10.1017/pan.2023.20.
+P: [21]	C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger, "On Calibration of Modern Neural Networks," in Proc. 34th Int. Conf. Machine Learning (ICML), PMLR vol. 70, 2017, pp. 1321 to 1330.
+TABLE 0
+Aditya Agarwal / Dept. of Computer Science and Engineering / ABES Engineering College / Ghaziabad, India | Aditya Kumar Rohila / Dept. of Computer Science and Engineering / ABES Engineering College / Ghaziabad, India | Ananya Garg / Dept. of Computer Science and Engineering / ABES Engineering College / Ghaziabad, India | Somya Srivastava / Dept. of Computer Science and Engineering / ABES Engineering College / Ghaziabad, India
+TABLE 1
+Ref. | Author(s), Year | Method / Model | Dataset | Key Result | Limitation / Gap
+[1] | Manakul et al., 2023 | Consistency of each sentence with stochastic samples (BERTScore, QA, n gram, NLI, prompting) | WikiBio GPT-3 (238 passages, 1,908 sentences) | NLI variant AUPRC 92.50 on NonFact and 45.17 on NonFact* | Errors the model repeats consistently look factual
+[2] | Farquhar et al., 2024 | Semantic entropy over clusters of meaning equivalent answers | Open domain QA and biography generation | Flags confabulations better than naive entropy baselines | Needs many samples; blind to confident errors
+[3] | Kuhn et al., 2023 | Entropy over bidirectional entailment clusters | Open domain QA | Predicts answer correctness better than token level uncertainty | Short answers only; no external check
+[4] | Kadavath et al., 2022 | Self evaluation of P(True) by the model | Multiple choice and open QA tasks | Large models are fairly well calibrated in many formats | Calibration weakens on unfamiliar tasks
+[5] | Min et al., 2023 | Atomic facts checked against Wikipedia | Biographies from several LMs | Exposes low factual precision in commercial LLM output | Scores whole outputs; costly decomposition
+[7] | Song et al., 2024 | Extracts verifiable claims only, checks with web search | Long form answers from many domains | Avoids penalizing statements that cannot be verified | Depends on search API and a strong LLM
+[8] | Wei et al., 2024 | SAFE: LLM agent issues search queries per fact | LongFact prompts | Agrees with crowd raters in most cases at lower cost | Many LLM and search calls per answer
+[9] | Chern et al., 2023 | Tool augmented verification (search, code execution) | QA, code, math, scientific review | One framework covers several task types | Relies on a GPT-4 class model
+[10] | Tang et al., 2024 | Small fact checkers trained on synthetic data | Aggregated grounded factuality benchmark | Near GPT-4 accuracy at a fraction of the cost | Assumes the grounding document is given
+[11] | Zha et al., 2023 | Unified alignment function trained on many tasks | Summarization and consistency benchmarks | Strong factual consistency scorer | Needs the context supplied; no retrieval
+[12] | Gao et al., 2023 | RARR: research evidence, then revise output | Outputs for QA, reasoning and dialogue | Improves attribution while keeping most text | Correction focus; several search calls
+[13] | Dhuliawala et al., 2024 | Chain of Verification: plan and answer check questions | List questions, QA, long form biographies | Reduces hallucinated items in generations | Uses the model's own, possibly wrong, knowledge
+TABLE 2
+Method | Retrieval | NonFact | NonFact* | Factual | AUROC
+Random | none | 72.96 | 29.72 | 27.04 | 50.00
+SelfCheck NLI (4) | none | 90.65 | 34.97 | 62.10 | 80.24
+Uncertainty branch | none | 91.66 | 36.34 | 69.43 | 83.00
+Evidence NLI (1) | oracle | 79.60 | 40.06 | 58.36 | 66.45
+Evidence branch | oracle | 90.39 | 44.53 | 70.47 | 81.26
+TruthLens fusion | oracle | 94.19 | 47.94 | 76.92 | 87.17
+Evidence NLI (1) | pooled | 79.51 | 39.53 | 56.03 | 65.63
+Evidence branch | pooled | 84.03 | 40.71 | 64.43 | 74.67
+TruthLens fusion | pooled | 93.07 | 48.86 | 74.45 | 85.52
+SelfCheckGPT NLI [1] | none | 92.50 | 45.17 | 66.08 | not given
+TABLE 3
+Feature | Weight, oracle | Weight, pooled | AUPRC without, oracle | AUPRC without, pooled
+ (4) | 0.625 | 0.823 | 93.36 | 90.01
+ (5) | 0.657 | 0.594 | 93.88 | 92.93
+ (1) | 0.609 | 0.540 | 94.04 | 92.64
+ (2) | 0.676 | 0.211 | 93.50 | 93.10
+ (3) | 0.705 | 0.504 | 92.93 | 92.72
+All five features |  |  | 94.19 | 93.07

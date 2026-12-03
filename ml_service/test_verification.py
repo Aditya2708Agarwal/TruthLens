@@ -3,7 +3,7 @@ from unittest.mock import patch
 
 import numpy as np
 
-from ml_service.app import CandidateClaim, VerificationRequest, decide_verdict, verify, weather_topic
+from ml_service.app import CandidateClaim, VerificationRequest, decide_verdict, explanation_for, verify, weather_topic
 from ml_service.langsearch import SearchError, WebPage
 
 
@@ -28,6 +28,10 @@ class VerdictTests(unittest.TestCase):
     def test_weather_claims_use_season_specific_evidence(self):
         self.assertEqual(weather_topic("In India, the summer season occurs from March to May."), "weather-summer")
         self.assertEqual(weather_topic("The southwest monsoon in India brings rain."), "weather-southwest")
+
+    def test_non_weather_contradiction_explains_evidence_without_topic(self):
+        best = {"title": "BERT paper", "topic": None, "origin": "curated"}
+        self.assertIn("conflicts with this claim", explanation_for("contradicted", best))
 
     def test_unresolved_claim_uses_live_evidence(self):
         class Embedder:

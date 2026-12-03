@@ -92,7 +92,8 @@ def explanation_for(verdict: str, best: dict | None) -> str:
     if verdict == "supported" and best:
         return f"The {location} from {best['title']} supports this claim. Review the linked source for context."
     if verdict == "contradicted" and best:
-        if best.get("topic", "").startswith("weather-"):
+        topic = best.get("topic")
+        if isinstance(topic, str) and topic.startswith("weather-"):
             return f"This differs from the IMD national seasonal classification in {best['title']}. Regional or informal season boundaries may differ."
         return f"The {location} from {best['title']} conflicts with this claim. Review the linked source for context."
     return "The available source passages do not provide decisive evidence for this claim. It should be checked before use."
